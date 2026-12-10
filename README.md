@@ -1,18 +1,18 @@
-# Hi, I'm Dev Raj — Full-Stack Web Developer & Cloud Enthusiast
+# Hi, I'm Dev Raj — Aspiring Software Developer & Web Enthusiast
 
-I am an aspiring **Full-Stack Software Developer** based in India, specializing in **Python**, **JavaScript**, and **AWS cloud services**. I focus on building responsive web applications, writing clean backend logic, and sharpening data structures and algorithms through daily problem-solving.
+I am a Computer Applications student and aspiring **Software Developer** based in India, building a strong programming foundation in **C**, **C++ (DSA)**, **Python**, and **Web Development**. I focus on writing clean, efficient code and consistently sharpening my problem-solving skills.
 
-- 🌱 **Currently Learning:** Full-Stack Web Development (React, Node.js, REST APIs) & Amazon Web Services (EC2, S3, Lambda)
+- 🌱 **Currently Learning:** Frontend & Backend Web Development (HTML, CSS, JavaScript) and Data Structures & Algorithms in **C++**
 - 💻 **Featured Work:** [Python Programming Internship Projects](https://github.com/callme-deva/interns-python-programming)
-- 🧠 **Problem Solving:** Practicing Data Structures & Algorithms on [LeetCode (@callme_devraj)](https://leetcode.com/u/callme_devraj/)
+- 🧠 **Problem Solving:** Practicing C++ DSA and algorithmic challenges on [LeetCode (@callme_devraj)](https://leetcode.com/u/callme_devraj/)
 - 📫 **Contact:** [asktodevraj@gmail.com](mailto:asktodevraj@gmail.com)
-- 💼 **Status:** Open to **Software Engineering Internships** and **Full-Stack Developer** opportunities
+- 💼 **Status:** Open to **Software Development** and **Web Development Internships**
 
 ---
 
 ## Technical Skills & Tech Stack
 
-- **Languages:** Python, JavaScript (ES6+), HTML5, CSS3, SQL
-- **Frameworks & Libraries:** React, Node.js, Express
-- **Cloud & DevOps:** AWS (Amazon Web Services), Git, GitHub, Linux
-- **Core Concepts:** Object-Oriented Programming (OOP), Data Structures & Algorithms, RESTful APIs
+- **Programming Languages:** C, C++, Python, JavaScript, SQL
+- **Web Technologies:** HTML5, CSS3, Responsive Web Design
+- **Tools & Platforms:** Git, GitHub, VS Code, Linux
+- **Core Concepts:** Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), Problem Solving
