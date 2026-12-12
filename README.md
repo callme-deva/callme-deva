@@ -6,7 +6,7 @@ I am a Computer Applications student and aspiring **Software Developer** based i
 - 💻 **Featured Work:** [Python Programming Internship Projects](https://github.com/callme-deva/interns-python-programming)
 - 🧠 **Problem Solving:** Practicing C++ DSA and algorithmic challenges on [LeetCode (@callme_devraj)](https://leetcode.com/u/callme_devraj/)
 - 📫 **Contact:** [asktodevraj@gmail.com](mailto:asktodevraj@gmail.com)
-- - 🔗 *LinkedIn:* [Dev Raj](https://www.linkedin.com/in/dev-raj-py/)
+-    **LinkedIn:** [Dev Raj](https://www.linkedin.com/in/dev-raj-py/)
 - 💼 **Status:** Open to **Software Development** and **Web Development Internships**
 
 ---
